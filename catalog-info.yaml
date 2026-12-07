@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: rhdh-plugin-certification
+  title: RHDH Plugin Smoke Testing
+  description: Runs smoke tests for plugins.
+  annotations:
+    github.com/project-slug: redhat-developer/rhdh-plugin-certification
+    backstage.io/source-location: url:https://github.com/redhat-developer/rhdh-plugin-certification/
+spec:
+  type: automation
+  lifecycle: deprecated
+  owner: group:default/rhdh-plugin-team
+  system: rhdh-plugin-delivery
